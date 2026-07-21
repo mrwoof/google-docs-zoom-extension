@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Google Docs/Sheets Auto Zoom",
+  "version": "2.0",
+  "description": "Sets the in-app Docs/Sheets zoom control to 125% on every load.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://docs.google.com/document/*",
+        "https://docs.google.com/spreadsheets/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
